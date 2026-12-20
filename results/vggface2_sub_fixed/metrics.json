@@ -1,0 +1,162 @@
+{
+ "face_model_epoch_5": {
+  "n_genuine": 18962,
+  "n_impostor": 1976041,
+  "mean_dist_genuine": 0.6175448865141626,
+  "mean_dist_impostor": 1.9470105801295492,
+  "std_dist_genuine": 0.7540155436390167,
+  "std_dist_impostor": 1.2560396282201187,
+  "auc": 0.8135843084098119,
+  "eer": 0.2594136048697705,
+  "eer_threshold": 0.789621114730835,
+  "tar_at_far": {
+   "0.1": {
+    "tar": 0.431441831030482,
+    "threshold": 0.23633968830108643,
+    "far_actual": 0.0999792008364199
+   },
+   "0.01": {
+    "tar": 0.06650142390043244,
+    "threshold": 0.02700197696685791,
+    "far_actual": 0.009997768264929726
+   },
+   "0.001": {
+    "tar": 0.007277713321379602,
+    "threshold": 0.004986286163330078,
+    "far_actual": 0.0009878337544615725
+   }
+  },
+  "operating_point": {
+   "eps": 0.001,
+   "tau_star": 0.004986286163330078,
+   "tar": 0.007277713321379602,
+   "frr": 0.9927222866786204,
+   "far": 0.0009878337544615725
+  },
+  "best_accuracy": 0.9904957536404707,
+  "best_accuracy_threshold": 8.392333984375e-05,
+  "far_resolution": 5.060623742118711e-07,
+  "seconds": 1.9,
+  "weights": "models/face_model_epoch_5.pth"
+ },
+ "face_model_epoch_10": {
+  "n_genuine": 18962,
+  "n_impostor": 1976041,
+  "mean_dist_genuine": 0.47484846241350176,
+  "mean_dist_impostor": 1.967578718679167,
+  "std_dist_genuine": 0.7282740821940019,
+  "std_dist_impostor": 1.3577379575170874,
+  "auc": 0.8297814955773073,
+  "eer": 0.23947889732018662,
+  "eer_threshold": 0.5384091138839722,
+  "tar_at_far": {
+   "0.1": {
+    "tar": 0.4485813732728615,
+    "threshold": 0.14425253868103027,
+    "far_actual": 0.09997768264929725
+   },
+   "0.01": {
+    "tar": 0.06671237211264634,
+    "threshold": 0.01597309112548828,
+    "far_actual": 0.009973983333341768
+   },
+   "0.001": {
+    "tar": 0.007119502162219175,
+    "threshold": 0.0031114816665649414,
+    "far_actual": 0.0009949186277005387
+   }
+  },
+  "operating_point": {
+   "eps": 0.001,
+   "tau_star": 0.0031114816665649414,
+   "tar": 0.007119502162219175,
+   "frr": 0.9928804978377809,
+   "far": 0.0009949186277005387
+  },
+  "best_accuracy": 0.9904957536404707,
+  "best_accuracy_threshold": 5.829334259033203e-05,
+  "far_resolution": 5.060623742118711e-07,
+  "seconds": 1.7,
+  "weights": "models/face_model_epoch_10.pth"
+ },
+ "face_model_epoch_15": {
+  "n_genuine": 18962,
+  "n_impostor": 1976041,
+  "mean_dist_genuine": 0.35999761027835137,
+  "mean_dist_impostor": 1.7848519537810548,
+  "std_dist_genuine": 0.5332939313794097,
+  "std_dist_impostor": 1.213511038126008,
+  "auc": 0.849696112781569,
+  "eer": 0.22887883224319144,
+  "eer_threshold": 0.47424089908599854,
+  "tar_at_far": {
+   "0.1": {
+    "tar": 0.4755827444362409,
+    "threshold": 0.13219010829925537,
+    "far_actual": 0.0999923584581494
+   },
+   "0.01": {
+    "tar": 0.08005484653517561,
+    "threshold": 0.013720989227294922,
+    "far_actual": 0.00999878038967815
+   },
+   "0.001": {
+    "tar": 0.009176247231304715,
+    "threshold": 0.0026764869689941406,
+    "far_actual": 0.000997448939571598
+   }
+  },
+  "operating_point": {
+   "eps": 0.001,
+   "tau_star": 0.0026764869689941406,
+   "tar": 0.009176247231304715,
+   "frr": 0.9908237527686953,
+   "far": 0.000997448939571598
+  },
+  "best_accuracy": 0.9904957536404707,
+  "best_accuracy_threshold": 3.230571746826172e-05,
+  "far_resolution": 5.060623742118711e-07,
+  "seconds": 1.7,
+  "weights": "models/face_model_epoch_15.pth"
+ },
+ "face_model_epoch_20": {
+  "n_genuine": 18962,
+  "n_impostor": 1976041,
+  "mean_dist_genuine": 0.3139992940716321,
+  "mean_dist_impostor": 1.7934815188121411,
+  "std_dist_genuine": 0.5177147789959479,
+  "std_dist_impostor": 1.2721005543754396,
+  "auc": 0.8591234343649727,
+  "eer": 0.2154328314622171,
+  "eer_threshold": 0.38544487953186035,
+  "tar_at_far": {
+   "0.1": {
+    "tar": 0.5143972154835987,
+    "threshold": 0.1274935007095337,
+    "far_actual": 0.09999590089476888
+   },
+   "0.01": {
+    "tar": 0.08021305769433604,
+    "threshold": 0.01414334774017334,
+    "far_actual": 0.009994731890684455
+   },
+   "0.001": {
+    "tar": 0.008648876700769961,
+    "threshold": 0.0027687549591064453,
+    "far_actual": 0.000989351941584208
+   }
+  },
+  "operating_point": {
+   "eps": 0.001,
+   "tau_star": 0.0027687549591064453,
+   "tar": 0.008648876700769961,
+   "frr": 0.99135112329923,
+   "far": 0.000989351941584208
+  },
+  "best_accuracy": 0.9904947511357126,
+  "best_accuracy_threshold": 5.054473876953125e-05,
+  "far_resolution": 5.060623742118711e-07,
+  "seconds": 1.7,
+  "weights": "models/face_model_epoch_20.pth"
+ }
+}

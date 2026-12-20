@@ -1,0 +1,5 @@
+model,AUC,EER,TAR@FAR=1e-1,TAR@FAR=1e-2,TAR@FAR=1e-3,tau*,best_acc,lfw_acc_10fold,lfw_acc_std
+face_model_epoch_5,0.6340,0.4024,0.2281,0.0376,0.0050,0.0109,0.9905,nan,nan
+face_model_epoch_10,0.6255,0.4063,0.2139,0.0312,0.0038,0.0092,0.9905,nan,nan
+face_model_epoch_15,0.6289,0.4086,0.2110,0.0326,0.0033,0.0089,0.9905,nan,nan
+face_model_epoch_20,0.6227,0.4124,0.2069,0.0320,0.0034,0.0080,0.9905,nan,nan

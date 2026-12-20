@@ -1,0 +1,11 @@
+{
+ "mode": "fixed",
+ "fallback_center_crop": false,
+ "total_images": 2000,
+ "fta_count": 2,
+ "fta_rate": 0.001,
+ "fta_files": [
+  "n000220/0558_01.jpg",
+  "n000424/0106_01.jpg"
+ ]
+}

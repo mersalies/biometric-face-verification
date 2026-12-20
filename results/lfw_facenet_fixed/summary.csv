@@ -1,0 +1,2 @@
+model,AUC,EER,TAR@FAR=1e-1,TAR@FAR=1e-2,TAR@FAR=1e-3,tau*,best_acc,lfw_acc_10fold,lfw_acc_std
+facenet_vggface2,0.9994,0.0063,0.9987,0.9960,0.9870,1.0718,0.9943,0.9935,0.0032

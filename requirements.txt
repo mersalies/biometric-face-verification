@@ -1,0 +1,12 @@
+# torch 2.5.x: facenet-pytorch хранит веса MTCNN в старом формате, torch >= 2.6 их не грузит
+torch==2.5.1
+torchvision==0.20.1
+numpy==2.5.5
+scikit-learn==1.10.0
+matplotlib==3.11.2
+tqdm==4.70.2
+pillow==13.0.0
+opencv-python-headless==5.1.0.95
+requests==2.34.2
+# ставить отдельно без зависимостей (она требует torch<2.3):
+#   uv pip install --no-deps facenet-pytorch==2.6.0
