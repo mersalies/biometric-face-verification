@@ -11,6 +11,7 @@
 | 3. Наборы данных | `dataset/DATASETS.md`, контрольные суммы, списки файлов, `pairs.txt` |
 | 4. Результаты обучения и оценки | `results/` (метрики, ROC, гистограммы), сводка — `ИТОГИ.md` |
 | 5. Результаты тестов на пользователе | `user_tests/` (`USER_TESTS.md`, JSON, SHA-256 снимков) |
+| Проверка гипотез | `stat_tests.py` → `results/stat_tests.{json,md}`, раздел 4 в `ИТОГИ.md` |
 | Окружение | `environment.txt`, `requirements.txt`, `README_ЗАПУСК.md` |
 | Целостность | `SHA256SUMS` (`sha256sum -c SHA256SUMS`) |
 
@@ -26,6 +27,10 @@
 | **FaceNet** | **99,35 ± 0,32%** | **0,63%** | **41 из 41** (порог FAR 0,1%) | **0 из 21** |
 
 Подробно, с доверительными интервалами, — в `ИТОГИ.md`.
+
+Все различия статистически значимы (α = 0,05, тест Макнемара на 6000 парах LFW, поправка Холма):
+своя модель лучше v1 (p < 0,0001), FaceNet лучше своей (p < 0,0001), 20 эпох лучше 5 (p = 0,008),
+ошибка предобработки снижает точность (p = 0,022, эффект слабый — 1,2 п.п.).
 
 ## Найденные и исправленные ошибки исходного кода
 1. Обучающие кропы портились: `to_pil_image` применялся к тензору в [−1, 1] и uint8 переполнялся.
@@ -45,7 +50,7 @@ uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt
 uv pip install --python .venv/bin/python --no-deps facenet-pytorch==2.6.0
 # LFW: скачать lfw.tgz в data/raw и распаковать (см. dataset/DATASETS.md), затем
-./reevaluate_all.sh && .venv/bin/python make_figures.py && .venv/bin/python make_report_tables.py
+./reevaluate_all.sh && .venv/bin/python make_figures.py && .venv/bin/python stat_tests.py && .venv/bin/python make_report_tables.py
 # программа
 .venv/bin/python main.py enroll me --photos <папка с вашими фото>
 .venv/bin/python main.py verify me --camera
